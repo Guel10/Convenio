@@ -62,12 +62,12 @@ Ferramentas para fortalecer vínculos com empresas conveniadas:
 
 ## Próximos Passos
 
-- [ ] Definição da stack tecnológica
-- [ ] Modelagem do banco de dados
-- [ ] Desenvolvimento da interface de usuário
-- [ ] Implementação do sistema de alertas
-- [ ] Integração com sistema de notificações
-- [ ] Testes de usabilidade
+- * Definição da stack tecnológica
+- * Modelagem do banco de dados
+- * Desenvolvimento da interface de usuário
+- * Implementação do sistema de alertas
+- * Integração com sistema de notificações
+- * Testes de usabilidade 
 
 ## Contato
 
