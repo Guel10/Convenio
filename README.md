@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+=======
+# Sistema de Gestão de Convênios TEIA
 
-First, run the development server:
+## Sobre o Projeto
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Sistema automatizado para gestão de termos de convênio do setor TEIA, desenvolvido para solucionar os desafios de acompanhamento descentralizado e manual dos convênios institucionais.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Objetivo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Centralizar e automatizar a gestão de convênios, proporcionando melhor visibilidade, organização e acesso às informações relacionadas a documentos, prazos de vigência e contatos institucionais.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Funcionalidades
 
-## Learn More
+### 1. Centralização Documental
+- Repositório único para armazenamento de todos os termos de convênio
+- Estrutura organizada que facilita o acesso e a gestão das informações
+- Controle centralizado de documentos institucionais
 
-To learn more about Next.js, take a look at the following resources:
+### 2. Dashboard de Indicadores
+O sistema fornece indicadores essenciais para o acompanhamento:
+- **Total de convênios ativos** no sistema
+- **Convênios próximos ao vencimento** (alertas automáticos)
+- **Status de vigência** em tempo real
+- Período padrão de validade: **5 anos** a partir da data de assinatura
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 3. Busca Avançada e Filtros
+Sistema de filtros inteligentes que permite:
+- Busca por **nome da empresa/instituição** conveniada
+- Filtro por **localização** (bairro)
+- Filtro por **status de vigência**:
+  - Ativo
+  - Vencido
+  - A vencer
+- **Filtros encadeados**: navegação drill-down para visualizar representantes e contatos associados a uma empresa específica
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 4. Gestão de Múltiplos Convênios
+- Suporte para múltiplos convênios com a mesma empresa simultaneamente
+- Associação individualizada de representantes para cada convênio
+- Prevenção de sobreposição de dados entre convênios distintos
 
-## Deploy on Vercel
+### 5. Informações Detalhadas
+Cada convênio mantém registro completo de:
+- Nome e dados de contato do representante da empresa
+- Histórico completo de convênios anteriores com a mesma instituição
+- Documentação associada
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 6. Relacionamento Institucional
+Ferramentas para fortalecer vínculos com empresas conveniadas:
+- Planejamento e registro de ações de relacionamento
+- Facilitação de visitas presenciais
+- Acesso rápido aos contatos prioritários
+- Histórico de interações institucionais
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Status do Projeto
+
+**Em Desenvolvimento** - Desafio Tecnologias 25.2
+
+## Observações Técnicas
+
+- O filtro por localização (bairro) é considerado funcionalidade adicional desejável
+- A definição da plataforma tecnológica e formato de implementação será determinada conforme viabilidade técnica
+- O sistema deve priorizar usabilidade e facilidade de acesso
+
+## Próximos Passos
+
+- * Definição da stack tecnológica
+- * Modelagem do banco de dados
+- * Desenvolvimento da interface de usuário
+- * Implementação do sistema de alertas
+- * Integração com sistema de notificações
+- * Testes de usabilidade 
+
+## Contato
+
+Para mais informações sobre o projeto, entre em contato com o setor TEIA.
+
+---
+
+**Desenvolvido para o Desafio Tecnologias 25.2**
+>>>>>>> 7389b19f909287ae5bf473c20da7954922c995aa
