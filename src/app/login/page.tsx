@@ -1,5 +1,4 @@
-// app/login/page.tsx
-"use client"
+'use client';
 
 import AuthLayout from "@/components/Layouts/AuthLayout"
 import { Button } from "@/components/ui/button"
@@ -52,7 +51,7 @@ export default function LoginPage() {
 
         <div className="text-right">
           <Link
-            href="/recuperar-senha"
+            href="/recuperar_senha"
             className="text-sm text-blue-700 hover:underline"
           >
             Esqueceu a senha?

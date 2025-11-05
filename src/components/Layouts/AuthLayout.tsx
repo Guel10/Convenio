@@ -27,7 +27,7 @@ export default function AuthLayout({
         <p className="mb-2">{subtitle}</p>
         <Link href={linkHref}>
           <Button
-            variant="outline"
+          color=""
             className="text-white border-white hover:bg-white hover:text-blue-900"
           >
             {buttonText}
