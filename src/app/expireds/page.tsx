@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from "react";
 // Importações usando a convenção de alias (@/) para os novos subcomponentes
 import SearchAndAddHeader from "@/components/forms/SearchAndAddHeader";

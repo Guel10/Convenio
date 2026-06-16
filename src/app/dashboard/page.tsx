@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from "react";
 // Importando componentes modulares
 import HomeSearch from "@/components/forms/HomeSearch"; // Assumindo que você tem o HomeSearch

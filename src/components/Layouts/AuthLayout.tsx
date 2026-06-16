@@ -8,7 +8,8 @@ interface AuthLayoutProps {
   title: string
   subtitle: string
   linkText: string
-  linkHref: string
+  linkHref?: string
+  onLinkClick?: () => void
   buttonText: string
 }
 
@@ -17,6 +18,7 @@ export default function AuthLayout({
   title,
   subtitle,
   linkHref,
+  onLinkClick,
   buttonText,
 }: AuthLayoutProps) {
   return (
@@ -25,14 +27,23 @@ export default function AuthLayout({
       <div className="hidden md:flex w-1/3 bg-blue-900 text-white flex-col justify-center items-center p-8">
         <h1 className="text-3xl font-bold mb-6">CONVEFLOW</h1>
         <p className="mb-2">{subtitle}</p>
-        <Link href={linkHref}>
+        {onLinkClick ? (
           <Button
-          color=""
+            type="button"
+            onClick={onLinkClick}
             className="text-white border-white hover:bg-white hover:text-blue-900"
           >
             {buttonText}
           </Button>
-        </Link>
+        ) : (
+          <Link href={linkHref!}>
+            <Button
+              className="text-white border-white hover:bg-white hover:text-blue-900"
+            >
+              {buttonText}
+            </Button>
+          </Link>
+        )}
         <img src="/logo-teia.png" alt="Logo TEIA" className="mt-10 w-32" />
       </div>
 
